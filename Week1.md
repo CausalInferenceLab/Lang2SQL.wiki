@@ -36,6 +36,13 @@
    - [http://34.125.140.137:9002](http://34.125.140.137:9002)
    - ID: `datahub`, PW: `datahub`
    - 현재 회사의 데이터 카탈로그를 확인할 수 있는 Datahub로 가정
+- 데이터 설명 보강
+  - 현재는 datahub의 subscription 관련만 table 및 column description이 작성되어 있음 (추가작성 예정 + 영문 작업이 완료되면 한글화 버전 만들 예정)
+  - entity_id: 회원번호
+  - activity_ts: activity 발생 timestamp
+  - activity: 특정 행동 (구독시작, 구독해지 등등)
+  - revenue_impact: 매출 영향
+  - feature_json: 회원 segment 혹은 구독 구분 존재 (active_user: 활성회원, basic_plan: 기본구독 ...)
 
 ## 사용되는 데이터 설명
 
@@ -85,6 +92,15 @@
 
 - **각자 하고싶은 부분 이슈 생성하기** 입니다. 아래는 예시입니다.
   - 반드시 직접 작업할 부분이 아니더라도 필요한 기능이나 개선이 필요한 부분에 대해 자유롭게 이슈를 생성할 수 있습니다.
+
+## Issue 생성 및 PR 까지
+
+- [이슈생성 + branch 생성](https://codesyun.tistory.com/entry/Git-Issue-%EB%B0%8F-Issue-Branch-%EC%83%9D%EC%84%B1%ED%95%98%EC%97%AC-%ED%94%84%EB%A1%9C%EC%A0%9D%ED%8A%B8-%EA%B4%80%EB%A6%AC%ED%95%98%EA%B8%B0)
+  - 블로그를 참고하셔서 이슈생성 및 해당 이슈와 연결된 branch 생성 (branch 머지시 issue가 close)
+- Issue에 포함되면 좋을 정보
+  - Why (이슈를 생성하는 이유) - 문제의 배경(Context)이나 필요성(Need)
+  - How (어떻게 개선 할것인지) - 개선 방향성이나 개선이 적용될 경우 기대효과
+  - What (이슈 해결을 위해 필요한 것) - 구체적인 To-Do List, 관련 문서 또는 참고자료 
 
 ## example
 
