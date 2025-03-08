@@ -43,6 +43,11 @@
   - activity: 특정 행동 (구독시작, 구독해지 등등)
   - revenue_impact: 매출 영향
   - feature_json: 회원 segment 혹은 구독 구분 존재 (active_user: 활성회원, basic_plan: 기본구독 ...)
+7. clickhouse 접속하여 데이터 확인
+- [http://34.125.140.137:8123/play](http://34.125.140.137:8123/play)
+  - ID: `clickhouse`, PW: `clickhouse`
+  - 현재 회사 데이터웨어하우스로 가정
+  - 테이블이 많지만 무슨데이터인지 잘 모르겠음 (이 문제를 저희가 해결하기 위한것이니 오히려 좋아...!)
 
 ## 사용되는 데이터 설명
 
