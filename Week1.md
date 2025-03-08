@@ -48,6 +48,7 @@
   - ID: `clickhouse`, PW: `clickhouse`
   - 현재 회사 데이터웨어하우스로 가정
   - 테이블이 많지만 무슨데이터인지 잘 모르겠음 (이 문제를 저희가 해결하기 위한것이니 오히려 좋아...!)
+  - `show tables`, `select * from client_stream_activated_on_product` ...
 
 ## 사용되는 데이터 설명
 
