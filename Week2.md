@@ -15,4 +15,5 @@
 - 라벨은 작업 카테고리 및 작업 구분을 나타냅니다. 예를 들어, 새로운 기능 추가 & agent 관련 작업이라면 `enhancement`, `agent`라벨을 사용합니다.
 - 3월 내 구현을 목표로 하는 기능들을 [Mission: March Complete ✅](https://github.com/CausalInferenceLab/Lang2SQL/milestone/1) 마일스톤에 추가해주세요.
   - 마일스톤은 생성하신 Issue에서 스크린샷과 같이 Milestone 부분에서 연결하시면 됩니다.
+  - 구현하실 목표에 대해서 이슈를 할당 받아주세요.
 - 현재 생성한 이슈가 3월 내 구현이 어렵다면, 이슈를 세분화하거나 다른 구현 목표를 설정해 주세요.
