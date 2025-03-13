@@ -7,6 +7,12 @@
   - `pip install pre_commit==4.1.0`
   - `pre-commit install`
 
+## 코드리뷰
+
+- [이모지로 코드리뷰 하기](https://wormwlrm.github.io/2024/02/04/Code-Review-with-Emoji.html)
+  - 개인적으로 선호하는 코드리뷰 방식이라 해당 방식으로 하는것을 제안드립니다.
+  - [출처 깃허브](https://github.com/wormwlrm/cremoji)
+
 ## MileStone
 
 ![image](https://github.com/user-attachments/assets/cf819a61-f8aa-4c19-ad69-4351d0206f66)
