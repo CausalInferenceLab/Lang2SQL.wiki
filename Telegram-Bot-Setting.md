@@ -10,7 +10,7 @@
 - 아래 값을 입력
 ```
 Name: TELEGRAM_BOT_TOKEN
-Secret: 7602815524:AAG8h3XuVdgBi2pcnMxl8FTmxzilieuyStE # your_telegram_bot_token (BotFather에게 받은 토큰) 
+Secret: your_telegram_bot_token (BotFather에게 받은 토큰) # 7602815524:AAG8h3XuVdgBi2pcnMxl8FTmxzilieuyStE
 ```
 - Save 버튼 클릭
 - 다시 "New repository secret" 버튼을 클릭
