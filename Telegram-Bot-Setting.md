@@ -1,5 +1,7 @@
 # GitHub Secrets 설정 방법
 - Telegram Bot 설정을 위해서는 Secret 설정이 필요합니다. 
+![image](https://github.com/user-attachments/assets/2604780b-25ad-47b4-aecd-345483614709)
+
 ## GitHub Repository에서 Secrets 설정
 - GitHub Repository로 이동
 - Settings 탭 클릭
