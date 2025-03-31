@@ -10,13 +10,13 @@
 - 아래 값을 입력
 ```
 Name: TELEGRAM_BOT_TOKEN
-Secret: your_telegram_bot_token (BotFather에게 받은 토큰) # 7602815524:AAG8h3XuVdgBi2pcnMxl8FTmxzilieuyStE
+Secret: your_telegram_bot_token (BotFather에게 받은 토큰)
 ```
 - Save 버튼 클릭
 - 다시 "New repository secret" 버튼을 클릭
 ```
 Name: TELEGRAM_CHAT_ID
-Secret: your_chat_id (Telegram getUpdates API로 가져온 값) # 6286596727
+Secret: your_chat_id (Telegram getUpdates API로 가져온 값)
 ```
 - Save 버튼 클릭
 
@@ -31,4 +31,4 @@ env:
 - Settings > Secrets and variables > Actions에서 수정 가능.
 
 ## Telegram Bot 접근하기
-- [t.me/Lang2sql_bot](t.me/Lang2sql_bot)
+- 단톡방 공유
