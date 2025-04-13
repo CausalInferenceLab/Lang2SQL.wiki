@@ -11,6 +11,7 @@
 ![image](https://github.com/user-attachments/assets/690dbd7e-c558-41ef-aec1-ed69eda0ce03)
 
 - 사용했던 쿼리를 추가했습니다.
+- client_stream_activated_on_product, client_activity_stream, client_stream_committed_to_churn, contact_stream_trial_converted_to_customer
 
 ## Glossary
 
