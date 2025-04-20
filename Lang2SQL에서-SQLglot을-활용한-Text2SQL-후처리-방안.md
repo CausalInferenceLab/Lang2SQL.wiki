@@ -1,5 +1,3 @@
-# Lang2SQL에서 SQLglot을 활용한 Text2SQL 후처리 방안
-
 Lang2SQL과 같은 Text2SQL 프로젝트는 자연어 질문을 SQL로 변환하는 데 중요한 역할을 합니다. 하지만 대규모 언어 모델(LLM)이 생성한 SQL은 구문, 의미, 효율성, 또는 특정 데이터베이스 방언(dialect) 호환성 측면에서 문제가 있을 수 있습니다. 따라서 생성된 SQL의 신뢰성과 효율성을 높이기 위해 **후처리(post-processing)** 단계가 필요합니다.
 
 이 글에서는 SQL 파서(parser)이자 변환기(transpiler)인 **SQLglot** 라이브러리를 Lang2SQL 프로젝트의 Text2SQL 후처리 과정에 통합하는 방안을 제안하고자 합니다. SQLglot의 다양한 기능을 활용하여 생성된 SQL의 품질을 향상시키고, 다양한 데이터베이스 환경에서의 호환성을 확보하는 구체적인 방법을 논의합니다.
