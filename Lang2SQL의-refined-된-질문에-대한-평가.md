@@ -156,7 +156,7 @@ Refined 된 질문은 자연어 문장 안에 필요한 정보를 담는 것뿐�
     <br>
 
     ```python
-    Schema Match Score = Refined 된 질문에서 언급된 엔티티 수 / 논리적으로 매칭된 엔티티 수
+    Schema Match Score = 논리적으로 매칭된 엔티티 수 / Refined 된 질문에서 언급된 엔티티 수
 
     ```
 
