@@ -83,7 +83,7 @@ Refined 된 질문이 좋은 구체화인지 판단하기 위해서는 다음과
 추상적인 표현을 제거하고, SQL 생성에 필요한 요소를 명시해야 합니다.   
 이를 위해 먼저 특징 추출(`Feature extraction`) 단계를 거쳐, 질문이 어떤 SQL 구조를 요구하는지 파악합니다.   
 
-🧱 Feature Extraction: Refined 된 질문으로부터 다음과 같은 특징을 추출합니다.   
+Feature Extraction: Refined 된 질문으로부터 다음과 같은 특징을 추출합니다.   
 
 ```json
 {
