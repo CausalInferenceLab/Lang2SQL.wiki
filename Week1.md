@@ -30,10 +30,10 @@
    ```
 5. Streamlit 서버 실행
    ```sh
-   lang2sql --datahub_server http://34.125.222.80:8080 run-streamlit
+   lang2sql --datahub_server http://34.16.140.205:8080 run-streamlit
    ```
 6. DataHub 대시보드 접속
-   - [http://34.125.222.80:9002](http://34.125.222.80:9002)
+   - [http://34.16.140.205:9002](http://34.16.140.205:9002)
    - ID: `datahub`, PW: `datahub`
    - 현재 회사의 데이터 카탈로그를 확인할 수 있는 Datahub로 가정
 - 데이터 설명 보강
@@ -44,7 +44,7 @@
   - revenue_impact: 매출 영향
   - feature_json: 회원 segment 혹은 구독 구분 존재 (active_user: 활성회원, basic_plan: 기본구독 ...)
 7. clickhouse 접속하여 데이터 확인
-- [http://34.125.222.80:8123/play](http://34.125.222.80:8123/play)
+- [http://34.16.140.205:8123/play](http://34.16.140.205:8123/play)
   - ID: `clickhouse`, PW: `clickhouse`
   - 현재 회사 데이터웨어하우스로 가정
   - 테이블이 많지만 무슨데이터인지 잘 모르겠음 (이 문제를 저희가 해결하기 위한것이니 오히려 좋아...!)
