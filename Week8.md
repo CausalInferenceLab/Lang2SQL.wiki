@@ -23,7 +23,8 @@
   - 기타: wiki에 좋은 내용 공유해주셨습니다! [문서1](https://github.com/CausalInferenceLab/Lang2SQL/wiki/Lang2SQL%EC%9D%98-refined-%EB%90%9C-%EC%A7%88%EB%AC%B8%EC%97%90-%EB%8C%80%ED%95%9C-%ED%8F%89%EA%B0%80), [문서2](https://github.com/CausalInferenceLab/Lang2SQL/wiki/Snowflake-SQL-%EC%A0%95%ED%99%95%EB%8F%84-%ED%8F%89%EA%B0%80-%EB%B0%A9%EB%B2%95)
 
 - **윤진님**
-  - 추가해주세요!
+  - 목표: Clickhouse 이외의 DB 인스턴스에 연결! + datahub이외의 카탈로그에서 메타 추출
+  - 기타: llm factory 오류 수정
 
 ---
 
