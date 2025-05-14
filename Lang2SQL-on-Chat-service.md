@@ -258,7 +258,7 @@ MCP를 활용하기 위해 "Attach" 버튼을 클릭하면, "Instructions" 아�
 
 ![image](https://github.com/user-attachments/assets/30d20a6d-65d9-4506-8aa5-f762bf7993e1)
 
-호출된 도구 옆의 "Run" 버튼을 누르면 함수가 실행되고, 실행이 완료되면 버튼이 "Import"로 변경됩니다. "Import" 버튼을 클릭하면 검색 결과를 다음 명령어(LLM에게 전달되는 프롬프트)에 포함하여 활용할 수 있습니다.
+호출된 도구 옆의 "Run" 버튼을 누르면 함수가 실행되고, 실행이 완료되면 버튼이 "Insert"와 "Attach File" 버튼이 나타납니다. "Insert" 버튼을 클릭하면 검색 결과를 다음 명령어(LLM에게 전달되는 프롬프트)에 포함하여 활용할 수 있습니다.
 
 ![image](https://github.com/user-attachments/assets/01f5b5e3-c432-4487-820a-0686e007c10f)
 
