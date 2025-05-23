@@ -1,0 +1,1 @@
+case 1: https://g.co/gemini/share/f9fb06338167
