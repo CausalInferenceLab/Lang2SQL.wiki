@@ -1,3 +1,5 @@
+<img width="1024" height="1024" alt="image" src="https://github.com/user-attachments/assets/3c740554-8c2d-4262-ae77-fa66d6af1d4e" />
+
 ## Lang2SQL 레포 요약
 이 레포는 "자연어 → SQL" 변환을 자동화하는 툴킷임.
 
